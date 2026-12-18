@@ -51,3 +51,4 @@ This is a polished frontend project starter. The resume feedback is a local demo
 - JWT authentication and role-based access
 - An AI provider integration through a server-side API (never expose API keys in React)
 - Admin panel for placement coordinators
+"# careerConnect" 
