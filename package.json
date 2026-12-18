@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node --input-type=module -e \"import('vite').then(({ build }) => build())\"",
     "preview": "vite preview"
   },
   "dependencies": {
